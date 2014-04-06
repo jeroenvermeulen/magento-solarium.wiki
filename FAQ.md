@@ -5,5 +5,5 @@ Caused by: org.apache.solr.common.SolrException: Error initializing QueryElevati
 	at org.apache.solr.core.SolrCore.<init>(SolrCore.java:594)
 	... 34 more
 Caused by: java.lang.NumberFormatException: For input string: "MA147LL/A"
-### A: Replace the example elevate.xml by an empty file.
-The Solr example configs include a file `elevate.xml` which influences the results when searching for "foo bar" or "ipad". Please replace this file by an empty file and restart Solr.
+### A: Remove examples from `elevate.xml`
+The Solr example configs include a file `elevate.xml` which influences the results when searching for "foo bar" or "ipad". Please edit this file and remove the examples.
