@@ -1,4 +1,5 @@
 * Solr Http password protection
+* Offer the option to used "Did you mean..." instead of only auto correcting search terms and searching on the corrected terms.
 * Build own index with separate fields instead of copying fulltext index
-* Fix search for "sonyvaio" with demo data
-* Do something more with layered navigation. Currently the "searchable" attributes are added to the index and you can search on the values.
+* Fix search for "sonyvaio" with demo data. SolrBridge can do this.
+* Make layered navigation based on Solr.
