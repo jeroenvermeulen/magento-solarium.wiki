@@ -3,3 +3,4 @@
 * Build own index with separate fields instead of copying fulltext index
 * Fix search for "sonyvaio" with demo data. SolrBridge can do this.
 * Make layered navigation based on Solr.
+* Autocomplete suggestions in search box
