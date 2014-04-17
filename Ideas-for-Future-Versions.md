@@ -4,4 +4,4 @@
 * Fix search for "sonyvaio" with demo data. SolrBridge can do this.
 * Make layered navigation based on Solr.
 * Autocomplete suggestions in search box
-* Ability to use separate Solr cores for each store view
+* Ability to use separate Solr cores for each store view, using multiple endpoints
