@@ -1,7 +1,7 @@
 * Solr Http password protection
 * Offer the option to used "Did you mean..." instead of only auto correcting search terms and searching on the corrected terms.
 * Build own index with separate fields instead of copying fulltext index
-* Fix search for "sonyvaio" with demo data. SolrBridge can do this.
+* Fix search for "sonivaio" with demo data. [SolrBridge can do this.](http://magento.yasova.org/search/?q=sonivaio)
 * Make layered navigation based on Solr.
 * Autocomplete suggestions in search box
 * Ability to use separate Solr cores for each store view, using multiple endpoints
