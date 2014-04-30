@@ -6,7 +6,7 @@
 * Ability to use separate Solr cores for each store view, using multiple endpoints
 * Catch error when Solr returns a product which does not (longer) exist in the database.
 
-# Already in progress
+##  Already in progress
 
 * Solr Http password protection
 * Split texts into multi-string field 
