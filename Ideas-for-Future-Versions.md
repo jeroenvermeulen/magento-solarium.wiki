@@ -4,7 +4,6 @@
 * Make layered navigation based on Solr.
 * Autocomplete suggestions in search box
 * Ability to use separate Solr cores for each store view, using multiple endpoints
-* Catch error when Solr returns a product which does not (longer) exist in the database.
 
 ##  Already in progress
 
