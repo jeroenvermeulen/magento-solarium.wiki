@@ -2,3 +2,4 @@
 * Fix search for "sonivaio" with demo data. [SolrBridge can do this.](http://magento.yasova.org/search/?q=sonivaio)
 * Make layered navigation based on Solr.
 * Ability to use separate Solr cores for each store view, using multiple endpoints
+* Add check of schema to "Test Connection"
