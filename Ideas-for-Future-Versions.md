@@ -5,4 +5,5 @@
 * Add [check of schema](http://localhost:8983/solr/admin/file/?contentType=text/xml;charset=utf-8&file=schema.xml) to "Test Connection"
 * Index CMS pages, show short text above product results, like Google results 
 * Fix search for "sonivaio" with demo data. [SolrBridge can do this.](http://magento.yasova.org/search/?q=sonivaio)
+* Add separate fields to Solr index, using [dynamic fields](http://www.triquanta.nl/blog/mastering-solr-part-ii-solr-request-en-schemaxml) or an automated push of schema.xml
 * Make layered navigation based on Solr.
