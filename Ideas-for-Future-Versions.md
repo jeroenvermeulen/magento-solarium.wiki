@@ -8,4 +8,4 @@
 * Add separate fields to Solr index, using [dynamic fields](http://www.triquanta.nl/blog/mastering-solr-part-ii-solr-request-en-schemaxml) or schema updating [using the REST API](https://wiki.apache.org/solr/SchemaRESTAPI) [SOLR-5287](https://issues.apache.org/jira/browse/SOLR-5287)
 * Make layered navigation based on Solr.
 * Allow to choose Search Weight per attribute
-* Add functionality tests https://github.com/MageTest/BehatMage
+* Add functionality tests, for example based on https://github.com/MageTest/BehatMage
