@@ -1,11 +1,14 @@
 * Install a Solr Server, version 3.x or 4.x
-* Make sure it is running
+* Make sure it is running, for example check the web interface.
 * Copy [schema.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/schema.xml) and [solrconfig.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/solrconfig.xml) to the `solr/config` dir inside the Solr Server dir.
 * Restart the Solr Server
-* Install this module
-* In Magento: Flush Cache Storage
-* Log out from Magento and log back in
-* Configure & test via: System > Configuration > CATALOG > Solarium Search
-* Reindex the "Catalog Search Index"
+* Install this extension in Magento, using one of these methods:
+  * [Magento Connect](http://www.magentocommerce.com/magento-connect/solr-search-based-on-solarium.html), the extension key is `http://connect20.magentocommerce.com/community/JeroenVermeulen_Solarium`
+  * Download and unpack a [release ZIP or TGZ file](https://github.com/jeroenvermeulen/magento-solarium/releases)
+  * Use [Modman](https://github.com/colinmollenhour/modman)
+* In Magento Admin: Flush Cache Storage
+* Log out from Magento Admin and log back in
+* Configure, test and enable via: System > Configuration > CATALOG > Solarium Search
+* Reindex the **Catalog Search Index**, this will update Solr (if enabled)
 * Test normal searching in the webshop
 * Test searching with a small typo in a larger word, this must return results
