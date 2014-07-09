@@ -1,4 +1,4 @@
-Welcome to the magento-solarium wiki!
+Welcome to the Magento-Solarium wiki!
 
 * [Installation Instructions](https://github.com/jeroenvermeulen/magento-solarium/wiki/Installation-Instructions)
 * [Ideas for Future Versions](https://github.com/jeroenvermeulen/magento-solarium/wiki/Ideas-for-Future-Versions)
