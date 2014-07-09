@@ -1,4 +1,4 @@
-* Install a Solr Server
+* Install a Solr Server, version 3.x or 4.x
 * Make sure it is running
 * Copy `schema.xml` and `solrconfig.xml` from the `app/code/community/JeroenVermeulen/Solarium/docs` dir to the `solr/config` dir inside the Solr Server dir.
 * Restart the Solr Server
