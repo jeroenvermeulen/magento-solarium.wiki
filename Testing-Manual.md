@@ -1,6 +1,3 @@
-Testing Solarium Search
-================
-
 ## Introduction
 
   * During all tests monitor the PHP error log, `var/log/system.log` and `var/log/exception.log`
