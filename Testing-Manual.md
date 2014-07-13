@@ -14,7 +14,8 @@
   * Frontend: Type the first 3 letters of longer word from a product title
   * It must show a box suggesting the whole word
   * Frontend: Type a whole word and then one letter from a product title
-  * It must show a box suggesting multiple words
+  * It must show a box suggesting multiple words, with amounts of results
+  * Click on a suggestion, it must search with the right amount of results 
 
 ## Product Save
 
