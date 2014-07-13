@@ -37,3 +37,7 @@
 
   * Search for two words which are in a product title but not next to each other
   * The Auto Complete will not work, but searching must return results
+
+## Did you mean
+
+  * Search for 'digit' in the Magento 1.6 demo data
