@@ -5,3 +5,4 @@ Welcome to the Magento-Solarium wiki!
 * [FAQ](https://github.com/jeroenvermeulen/magento-solarium/wiki/FAQ)
 * [Issue Tracker](https://github.com/jeroenvermeulen/magento-solarium/issues)
 * [Testing Manual](https://github.com/jeroenvermeulen/magento-solarium/wiki/Testing-Manual)
+* [Changelog](https://github.com/jeroenvermeulen/magento-solarium/wiki/Changelog)
