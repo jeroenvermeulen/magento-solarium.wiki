@@ -1,5 +1,3 @@
-# Change Log
-
 ### v1.0.1-beta
 
   * Initial Magento Connect release
