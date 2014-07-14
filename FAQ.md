@@ -12,7 +12,7 @@ The Solr example configs include a file `elevate.xml` which influences the resul
 
 ### Q: How do I install a Solr server?
 We often get this question. We are sorry but it is a bit outside our scope.
-### A: You can Google it, or ask/hire a sys admin
+### A: You can Google it, or ask / hire a sys admin
 It highly depends on which version of what operating system you are using on your server.
 Solr already exists since 2004, so there is a lot of documentation how to install and configure Solr.
 For example if you are using Ubuntu 12, Google: [How to install Apache Solr on Ubuntu 12](https://www.google.com/search?q=How%20to%20install%20Apache%20Solr%20on%20Ubuntu%2012).
