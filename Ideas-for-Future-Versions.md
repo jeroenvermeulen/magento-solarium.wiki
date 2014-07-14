@@ -1,4 +1,4 @@
-* When auto correcting typos in search terms, show what we did search for instead [example](http://magento.yasova.org/search/?q=sonivaio)
+* When auto correcting typos in search terms, show what we did search for instead. [Example](http://magento.yasova.org/search/?q=sonivaio)
 * Better separation of timeouts between connect, search/suggest and reindex
 * Ability to use separate Solr cores for each store view, using multiple endpoints
 * Add [check of schema](http://localhost:8983/solr/admin/file/?contentType=text/xml;charset=utf-8&file=schema.xml) to "Test Connection"
