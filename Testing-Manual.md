@@ -40,4 +40,5 @@
 
 ## Did you mean
 
-  * Search for 'digit' in the Magento 1.6 demo data
+  * Search for a word from a product title, but without the last 2 or 3 letters
+  * It must show several suggestions you could search for
