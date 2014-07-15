@@ -27,5 +27,5 @@ In *System >> Configuration >> CATALOG >> Solarium Search* the test connects to 
 ```Error reindexing Solr: ERROR: [doc=null] unknown field 'product_id' Please check the Solr server configuration.```
 
 ### A: Install schema.xml and restart Solr
-Please verify you took all steps described in the [Installation-Instructions](https://github.com/jeroenvermeulen/magento-solarium/wiki/Installation-Instructions).
+Please verify you took all steps described in the [Installation Instructions](https://github.com/jeroenvermeulen/magento-solarium/wiki/Installation-Instructions).
 You probably missed step 3 or 4.
