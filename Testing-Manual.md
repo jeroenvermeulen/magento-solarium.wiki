@@ -6,6 +6,7 @@
 ## General flow
 
   * Admin: System > Configuration > CATALOG > Solarium search > Solr Server > Test Connection
+  * Admin: System > Configuration > CATALOG > Solarium search > Solr Server > Self Test
   * Admin: System > Index Management > Catalog Search Index > Reindex Data
   * Frontend: Search with small typo
   * The search must return results, correcting the typo
