@@ -1,6 +1,6 @@
 1. Install a Solr Server, version 3.x or 4.x
 * Make sure it is running, for example check the web interface.
-* Copy [schema.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/schema.xml) and [solrconfig.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/solrconfig.xml) to the `solr/config` dir inside the Solr Server dir.
+* Copy [schema.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/schema.xml) and [solrconfig.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/solrconfig.xml) to the `solr/config` dir inside the Solr Server dir. For a multi-core or Solr 4.x server, by default the dir is `collection1/solr/config`.
 * Restart the Solr Server
 * Install this extension in Magento, using one of these methods:
   * [Magento Connect](http://www.magentocommerce.com/magento-connect/solr-search-based-on-solarium.html), the extension key is `http://connect20.magentocommerce.com/community/JeroenVermeulen_Solarium`
