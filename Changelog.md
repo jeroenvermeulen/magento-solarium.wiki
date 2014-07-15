@@ -80,3 +80,13 @@
   * "Did you mean" suggestions - thanks @toonvd
   * Bugfix for #20: Searching on URL produces error in Solr log - thanks @toonvd
   * Search in Solr for every search, to be more flexible.
+
+### v1.6.1-beta
+
+  * Bugfix for "Did you mean" html
+
+### v1.6.2-beta
+
+  * Added self test to configuration
+  * Made nr of "did you mean" suggestions configurable
+  * Bugfix for issue #32 Error reindexing Solr - timeout
