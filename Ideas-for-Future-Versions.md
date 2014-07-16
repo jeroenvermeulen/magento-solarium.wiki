@@ -9,7 +9,7 @@
 * Show direct results in autosuggest window, [for example like this](http://www.magentocommerce.com/magento-connect/media/catalog/product/cache/9/image/9df78eab33525d08d6e5fb8d27136e95/6/-/6-autocomplete_1_1.jpg).
 
 ### Inner workings
-* Improve performance on autocomplete
+* Improve performance on auto suggest
 * Better separation of timeouts between connect, search/suggest and reindex
 * Ability to use separate Solr cores for each store view, using multiple endpoints
 * Fix search for "sonivaio" with demo data. [SolrBridge can do this.](http://magento.yasova.org/search/?q=sonivaio)
