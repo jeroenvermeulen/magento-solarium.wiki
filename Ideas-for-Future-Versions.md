@@ -11,10 +11,11 @@
 * Better separation of timeouts between connect, search/suggest and reindex
 * Ability to use separate Solr cores for each store view, using multiple endpoints
 * Fix search for "sonivaio" with demo data. [SolrBridge can do this.](http://magento.yasova.org/search/?q=sonivaio)
+* Add option to enable searching for partial words
 
 ### Configuration Screen
 * Add [check of schema](http://localhost:8983/solr/admin/file/?contentType=text/xml;charset=utf-8&file=schema.xml) to "Test Connection"
-* Or: Add complete self-test to Config screen
+* Improve Self Test to test autocomplete, "did you mean", typo correction.
 
 ### Development Tools
 * Add functionality tests, for example based on https://github.com/MageTest/BehatMage
