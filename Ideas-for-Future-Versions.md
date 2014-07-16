@@ -5,7 +5,7 @@
 * Allow to choose Search Weight per attribute
 
 ### Frontend
-* When auto correcting typos in search terms, show what we did search for instead. [Example](http://magento.yasova.org/search/?q=sonivaio) [Example 2](http://www.magentocommerce.com/magento-connect/media/catalog/product/cache/9/image/725x680/9df78eab33525d08d6e5fb8d27136e95/7/-/7-spellcheck_1_1.jpg)
+* When auto correcting typos in search terms, show what we did search for instead. [Example](http://magento.yasova.org/search/?q=sonivaio)
 * Show direct results in autosuggest window, [for example like this](http://www.magentocommerce.com/magento-connect/media/catalog/product/cache/9/image/9df78eab33525d08d6e5fb8d27136e95/6/-/6-autocomplete_1_1.jpg).
 
 ### Inner workings
