@@ -3,12 +3,13 @@
   * During all tests monitor the PHP error log, `var/log/system.log` and `var/log/exception.log`
   * During all tests monitor the JavaScript console
   * Start with a clean Magento cache
+  * Make sure you enabled all features via *System > Configuration > CATALOG > Solarium search > Search Results* 
 
 ## General flow
 
-  * Admin: *System > Configuration > CATALOG > Solarium search > Solr Server > Test Connection*. 
+  * Admin: *System > Configuration > CATALOG > Solarium search > Solr Server > Test Connection* 
     * Must return Success.
-  * Admin: *System > Configuration > CATALOG > Solarium search > Solr Server > Self Test*. 
+  * Admin: *System > Configuration > CATALOG > Solarium search > Solr Server > Self Test* 
     * Must return all Success.
   * Admin: *System > Index Management > Catalog Search Index > Reindex Data*
   * Frontend: Search with small typo
