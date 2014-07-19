@@ -7,7 +7,7 @@
 ### Frontend
 * When auto correcting typos in search terms, show what we did search for instead. [Example](http://magento.yasova.org/search/?q=sonivaio)
 * Show direct results in autosuggest window, [for example like this](http://www.magentocommerce.com/magento-connect/media/catalog/product/cache/9/image/9df78eab33525d08d6e5fb8d27136e95/6/-/6-autocomplete_1_1.jpg).
-* Making autocomplete perform faster during typing instead of after the last keystroke.
+* Making autocomplete appear during typing instead of after the last keystroke.
 
 ### Inner workings
 * Improve performance on auto suggest
