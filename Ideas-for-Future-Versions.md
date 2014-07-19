@@ -20,4 +20,5 @@
 * Improve Self Test to test autocomplete, "did you mean", typo correction.
 
 ### Development Tools
+* Remove gitignore stuff, since we use Modman to develop these days
 * Add functionality tests, for example based on https://github.com/MageTest/BehatMage
