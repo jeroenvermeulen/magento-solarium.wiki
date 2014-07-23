@@ -26,7 +26,7 @@
 ## Auto Complete: Use Terms
 
   * Backend: *System > Configuration > CATALOG > Solarium search > Search Results*
-    * Disable: *Show Products as Autocomplete*
+    * Disable: *Show Products as Autocomplete*, Save Config
   * Frontend: Type the first 3 letters of longer word from a product title
     * It must show a box suggesting the whole word
   * Frontend: Type a whole word and then one letter from a product title
