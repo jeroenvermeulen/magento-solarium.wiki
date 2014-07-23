@@ -1,5 +1,6 @@
 ## Introduction
 
+  * Make sure the test environment is updated to the version you wish to test
   * During all tests monitor the PHP error log, `var/log/system.log` and `var/log/exception.log`
   * During all tests monitor the JavaScript console
   * Start with a clean Magento cache
