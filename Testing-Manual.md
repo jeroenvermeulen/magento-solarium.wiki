@@ -16,14 +16,23 @@
   * Frontend: Search with small typo
     * The search must return results, correcting the typo
 
-## Auto Complete
+## Auto Complete: Use Products
 
+  * Frontend: Type the first 3 letters of longer word from a product title
+    * It must show a box suggesting the product with picture
+  * Click on a suggestion
+    * It must take you directly to the product
+
+## Auto Complete: Use Terms
+
+  * Backend: *System > Configuration > CATALOG > Solarium search > Search Results*
+    * Disable: *Show Products as Autocomplete*
   * Frontend: Type the first 3 letters of longer word from a product title
     * It must show a box suggesting the whole word
   * Frontend: Type a whole word and then one letter from a product title
     * It must show a box suggesting multiple words, with amounts of results
   * Click on a suggestion
-    * it must search with the right amount of results 
+    * It must search with the right amount of results 
 
 ## Product Save
 
