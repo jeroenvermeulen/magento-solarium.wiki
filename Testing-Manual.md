@@ -55,7 +55,14 @@
   * Search for two words which are in a product title but not next to each other
   * The Auto Complete will not work, but searching must return results
 
-## Did you mean
+## Autocorrect
 
   * Search for a word from a product title, but without the last 2 or 3 letters
   * It must show several suggestions you could search for
+
+## Did you mean 
+
+  * To test this you need to have a word in the index which is very popular. Plus you need another word which differs only one letter, and has very few results.
+  * When you search for the word with very few results
+    * It must show the few results
+    * It must show *Did you mean: [the more popular word]*
