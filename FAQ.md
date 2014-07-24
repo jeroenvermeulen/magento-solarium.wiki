@@ -7,6 +7,8 @@ The way the Solarium extension works is:
 In the [future](https://github.com/jeroenvermeulen/magento-solarium/wiki/Ideas-for-Future-Versions) we plan to completely build our own index.
 You can reduce the time the Fulltext index needs by disabling *Use in Quick Search* for attributes which don't need to be searchable. You can do this in the Admin via *Catalog > Attributes > Manage Attributes*.
 
+***
+
 ### Q: I have an Error about QueryElevationComponent and "MA147LL/A"
 Caused by: org.apache.solr.common.SolrException: Error initializing QueryElevationComponent.
 	at org.apache.solr.handler.component.QueryElevationComponent.inform(QueryElevationComponent.java:202)
