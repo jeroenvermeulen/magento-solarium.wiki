@@ -57,8 +57,8 @@
 
 ## Autocorrect
 
-  * Search for a word from a product title, but without the last 2 or 3 letters
-  * It must show several suggestions you could search for
+  * Search for a word from a product title, but without the last letter
+  * It must show results for the whole word, and notice you it searched for the whole word instead
 
 ## Did you mean 
 
