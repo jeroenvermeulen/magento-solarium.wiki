@@ -62,8 +62,8 @@
 
 ## Did you mean 
 
-  * To test this you need to have a word in the index which is very popular, example: `sony`
-  * You need another word which differs only one letter, and has very few results, example: `any`
+  * To test this you need to have a word in the index which is very popular, example: `any`
+  * You need another word which differs only one letter, and has very few results, example: `sony`
   * When you search for the word with very few results
     * It must show the few results
     * It must show *Did you mean: [the more popular word]*
