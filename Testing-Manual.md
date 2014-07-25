@@ -55,10 +55,10 @@
   * Search for two words which are in a product title but not next to each other
   * The Auto Complete will not work, but searching must return results
 
-## Autocorrect
+## Autocorrect of typos
 
-  * Search for a word from a product title, but without the last letter
-  * It must show results for the whole word, and notice you it searched for the whole word instead
+  * Search for a word from a product title, but with one typo
+  * It must show results for the right word, and notice you it searched for the this word instead
 
 ## Did you mean 
 
