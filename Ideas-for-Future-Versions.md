@@ -13,7 +13,6 @@
 * Improve performance on auto suggest
 * Better separation of timeouts between connect, search/suggest and reindex
 * Ability to use separate Solr cores for each store view, using multiple endpoints
-* Fix search for "sonivaio" with demo data. [SolrBridge can do this.](http://magento.yasova.org/search/?q=sonivaio)
 * Add option to enable searching for partial words
 
 ### Configuration Screen
