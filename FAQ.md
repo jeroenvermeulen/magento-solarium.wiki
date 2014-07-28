@@ -3,6 +3,8 @@ We received some questions from users who are able to find most of the products 
 ### A: Please check these things:
 * The product's *Visibility* needs to be set to `Catalog,Search` or `Search`.
 * The attribute which contains the value you search for needs to have *Use in Quick Search* enabled
+* Edit and save the product once
+* Search for another string which is found in the same product
 * Do a full reindex of the *Catalog Search Index*.
 * Last resort: Check if you can find the product using Magento's native search after disabling Solarium
 
