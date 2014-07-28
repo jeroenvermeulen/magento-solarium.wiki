@@ -1,9 +1,9 @@
 ### Q: Product X is not showing in search results
 We received some questions from users who are able to find most of the products via Solarium Search, but some don't show up.
 ### A: Please check these things:
-* The product's **Visibility** needs to be set to **Catalog,Search** or **Search**.
-* The attribute which contains the value you search for needs to have **Use in Quick Search** enabled
-* Do a full reindex of the **Catalog Search Index**.
+* The product's *Visibility* needs to be set to `Catalog,Search` or `Search`.
+* The attribute which contains the value you search for needs to have *Use in Quick Search* enabled
+* Do a full reindex of the *Catalog Search Index*.
 * Last resort: Check if you can find the product using Magento's native search after disabling Solarium
 
 ### Q: Indexing takes long.
