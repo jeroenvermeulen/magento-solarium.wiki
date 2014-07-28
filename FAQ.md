@@ -6,6 +6,8 @@ We received some questions from users who are able to find most of the products 
 * Do a full reindex of the *Catalog Search Index*.
 * Last resort: Check if you can find the product using Magento's native search after disabling Solarium
 
+***
+
 ### Q: Indexing takes long.
 On a shop with for example 50000 products, the indexing may take a while.
 ### A: Reduce searchable attributes if possible
