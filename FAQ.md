@@ -1,6 +1,7 @@
 ### Q: Product X is not showing in search results
 We received some questions from users who are able to find most of the products via Solarium Search, but some don't show up.
 ### A: Please check these things:
+* Check if there is be a redirect configured via the Admin: *Catalog > Search Terms* which changes the results
 * The product's *Visibility* needs to be set to `Catalog,Search` or `Search`. Also check the setting for the specific store view.
 * The attribute which contains the value you search for needs to have *Use in Quick Search* enabled
 * Edit and save the product once
