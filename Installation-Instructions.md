@@ -1,4 +1,5 @@
-1. Install a Solr Server, version 3.x or 4.x
+1. Make sure you run Magento 1.6 or newer 
+* Install a Solr Server, version 3.x or 4.x
 * Make sure it is running, for example check the web interface.
 * Copy [schema.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/schema.xml) and [solrconfig.xml](https://github.com/jeroenvermeulen/magento-solarium/blob/master/app/code/community/JeroenVermeulen/Solarium/docs/solrconfig.xml) to the `solr/config` dir inside the Solr Server dir. For a multi-core or Solr 4.x server, by default the dir is `solr/collection1/config`.
 * Restart the Solr Server
