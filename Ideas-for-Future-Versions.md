@@ -3,6 +3,7 @@
 * Add separate fields to Solr index, using [dynamic fields](http://www.triquanta.nl/blog/mastering-solr-part-ii-solr-request-en-schemaxml) or schema updating [using the REST API](https://wiki.apache.org/solr/SchemaRESTAPI) [SOLR-5287](https://issues.apache.org/jira/browse/SOLR-5287)
 * Make layered navigation based on Solr.
 * Allow to choose Search Weight per attribute
+* Product boosting
 
 ### Frontend
 * When auto correcting typos in search terms, show what we did search for instead. [Example](http://magento.yasova.org/search/?q=sonivaio)
