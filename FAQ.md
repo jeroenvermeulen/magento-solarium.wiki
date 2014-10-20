@@ -44,6 +44,7 @@ Solr already exists since 2004, so there is a lot of documentation how to instal
 For example if you are using Ubuntu 12, Google: [`How to install Apache Solr on Ubuntu 12`](https://www.google.com/search?q=How%20to%20install%20Apache%20Solr%20on%20Ubuntu%2012).
 We do have a wiki page with an [overview of the steps get Solarium Search working in Magento](https://github.com/jeroenvermeulen/magento-solarium/wiki/Installation-Instructions).
 If possible, you can ask your system administrator, or hire a freelancer.
+
 Please note: an Apache webserver is not the same as a Solr search server, you probably need both.
 
 ***
