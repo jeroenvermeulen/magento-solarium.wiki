@@ -15,6 +15,7 @@
 * Better separation of timeouts between connect, search/suggest and reindex
 * Ability to use separate Solr cores for each store view, using multiple endpoints
 * Add option to enable searching for partial words
+* Add search term save when an autosuggest product is clicked
 
 ### Configuration Screen
 * Add [check of schema](http://localhost:8983/solr/admin/file/?contentType=text/xml;charset=utf-8&file=schema.xml) to "Test Connection"
